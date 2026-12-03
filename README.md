@@ -423,6 +423,8 @@ https://arxiv.org/abs/2506.18096
 
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
+- [NLPForge](https://github.com/Iammilansoni/NLPForge)  ![GitHub Repo stars](https://img.shields.io/github/stars/Iammilansoni/NLPForge)
+  - 开源（MIT）自然语言到 REST API 语义路由与结构化参数提取系统，基于 FastAPI、PostgreSQL（pgvector HNSW + 行级安全隔离 RLS）、Celery 和 Next.js 构建；先通过规则提取确定字段，再由 LLM 补全并强制校验提取值在原始请求中有据可查（减少幻觉编造），支持 Ollama 本地离线运行及 20+ 模型提供商。
 
 ### 评测框架
 
