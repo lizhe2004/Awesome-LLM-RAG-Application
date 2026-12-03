@@ -407,6 +407,8 @@ https://arxiv.org/abs/2506.18096
   - Open Parse 旨在通过提供灵活、易于使用的库来填补这一空白，该库能够直观地识别文档布局并有效地对其进行分块。
 - [ExtractThinker](https://github.com/enoch3712/ExtractThinker) ![GitHub Repo stars](https://img.shields.io/github/stars/enoch3712/ExtractThinker)
   - 使用 LLMs 从文件和文档中提取数据的库。 extract_thinker 在文件和 LLMs 之间提供 ORM 风格的交互，从而实现灵活且强大的文档提取工作流程。
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)
+  - Apache-2.0 开源单次前向推理 INT8 ONNX 联合实体与关系抽取模型（提供 Python 与独立 Java 17+ 运行器）：通过 `[startChar:endChar]` 原文字符偏移切片直接输出类型化实体、三元组和 W3C Schema.org JSON-LD 图谱，适用于 CPU 上的确定性 GraphRAG 与结构化文档预处理。
 - [OmniParser](https://github.com/AlibabaResearch/AdvancedLiterateMachinery/tree/main/OCR/OmniParser) ![GitHub Repo stars](https://img.shields.io/github/stars/AlibabaResearch/AdvancedLiterateMachinery)
   - OmniParser 是一个统一的框架，无缝地结合了三个基本的 OCR 任务：文本识别、关键信息提取和表格识别。
 - [python-readability](https://github.com/buriy/python-readability) ![GitHub Repo stars](https://img.shields.io/github/stars/buriy/python-readability)
