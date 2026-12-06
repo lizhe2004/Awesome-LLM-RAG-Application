@@ -371,6 +371,9 @@ https://arxiv.org/abs/2506.18096
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
   - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
 
+- [ColdMemory](https://github.com/ColdStack-dev/coldstack) ![GitHub Repo stars](https://img.shields.io/github/stars/ColdStack-dev/coldstack)
+  - 本地优先的纯 Python 标准库（零运行时依赖、Apache-2.0）AI 记忆与文档检索 MCP 服务器：支持直接索引 Markdown 笔记、Obsidian/LLM Wiki、Git 仓库以及 Claude Code/Codex 本地会话历史（`coldmemory init --sessions`、`--preset llm-wiki`），查询时返回实时磁盘 `file:line` 引用，支持 `rm` 删除后即时遗忘与跨工具交接简报（`coldmemory handoff --copy`），可通过 PyPI（`coldmemory`）和 Homebrew 安装。
+
 ### 预处理
 
 - [markitdown](https://github.com/microsoft/markitdown) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/markitdown)
