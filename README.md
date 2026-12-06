@@ -686,6 +686,7 @@ https://arxiv.org/abs/2506.18096
 https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://img.shields.io/github/stars/nickscamara/open-deep-research)
 - https://github.com/SkyworkAI/DeepResearchAgent ![GitHub Repo stars](https://img.shields.io/github/stars/SkyworkAI/DeepResearchAgent)
 - https://github.com/firecrawl/firesearch  ![GitHub Repo stars](https://img.shields.io/github/stars/firecrawl/firesearch)
+- https://github.com/theluckystrike/arxiv-preprints-research-mcp ![GitHub Repo stars](https://img.shields.io/github/stars/theluckystrike/arxiv-preprints-research-mcp)
 
 ## 应用参考
 
