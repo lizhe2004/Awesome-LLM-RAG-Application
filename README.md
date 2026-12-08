@@ -420,6 +420,8 @@ https://arxiv.org/abs/2506.18096
 - [MegaParse](https://github.com/QuivrHQ/MegaParse) ![GitHub Repo stars](https://img.shields.io/github/stars/QuivrHQ/MegaParse)
   - MegaParse 是一个强大且通用的解析器,可以轻松处理各种类型的文档,包括文本、PDF、PowerPoint 演示文稿、Word 文档等。它旨在在解析过程中尽可能减少信息丢失。
   - 解析内容包括: ✅ Tables ✅ TOC ✅ Headers ✅ Footers ✅ Images
+- [StructMint Automation Kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) ![GitHub Repo stars](https://img.shields.io/github/stars/stqnbapxao-source/structmint-b2b-automation-kit)
+  - MIT 开源的文档与音视频 RAG 预处理工具包及云端 MCP 服务器（兼容 Claude Code / Cursor / Dify / n8n）：支持扫描 PDF 与票据 RapidOCR 提取、多页与旋转表格还原及版本差异对比、以及播客/长音频 Whisper INT8 转录与按 Token 边界切分的 RAG 分块。
 
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
