@@ -371,6 +371,9 @@ https://arxiv.org/abs/2506.18096
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
   - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
 
+- [PageVM](https://github.com/yichen11818/pagevm) ![GitHub Repo stars](https://img.shields.io/github/stars/yichen11818/pagevm)
+  - 纯 Rust 单文件（~7.5 MiB，MIT）零切块、零向量的 LLM 虚拟内存与 MCP 检索引擎：基于压缩 FM-Index 自索引（索引体积为原文 38.6–41.8%，支持 SHA-256 100% 无损还原）与原生结构化页表，按需零拷贝 `mmap`（1.8–2.8 ms）挂载完整章节与代码符号（代码块零截断），支持微秒级精确子串/CJK 检索（3–5 µs）、逐字引用校验与 MemR³ 上下文 GC，内置 `.docx` 提取与 17 个 MCP 工具。
+
 ### 预处理
 
 - [markitdown](https://github.com/microsoft/markitdown) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/markitdown)
