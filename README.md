@@ -489,6 +489,15 @@ https://arxiv.org/abs/2506.18096
     - 支持无头 Chrome 渲染动态页面、代理和并发控制。
     - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
     </details>
+- [TinyFish](https://www.tinyfish.ai/)
+    <details>
+      <summary>详情</summary>
+
+    - TinyFish 是面向 AI 智能体的网页搜索与抓取 API（闭源托管服务）。
+    - TinyFetch 每次读取最多 10 个网址，包括依赖 JavaScript 渲染的页面，返回 Markdown、HTML 或 JSON；失败的网址单独给出原因。
+    - TinySearch 搜索实时网页、新闻和学术论文，可按日期、域名、地区和语言过滤，适合 RAG 先检索再抓取。
+    - 提供 Python 和 TypeScript SDK，以及托管 MCP 服务器（`https://agent.tinyfish.ai/mcp`）。示例代码见 [tinyfish-cookbook](https://github.com/tinyfish-io/tinyfish-cookbook)。
+    </details>
 
 
 ### 安全护栏
