@@ -7,6 +7,7 @@ Awesome LLM RAG Application is a curated list of application resources based on 
 (latest update: 2025-12-19)
 
 --- 
+提示：更多关于agent智能体相关材料，可以访问[https://github.com/lizhe2004/awesome-llm-agent](https://github.com/lizhe2004/awesome-llm-agent)
 
 - [综述](#综述)
   - [论文](#论文)
@@ -367,6 +368,9 @@ https://arxiv.org/abs/2506.18096
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) ![GitHub Repo stars](https://img.shields.io/github/stars/MervinPraison/PraisonAI)
   - 生产就绪的多AI代理框架，支持RAG、Agentic RAG工作流、100+LLM支持、MCP协议集成、内置记忆系统（短期、长期、实体、情景记忆）和自我反思功能。
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
+  - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
+
 ### 预处理
 
 - [markitdown](https://github.com/microsoft/markitdown) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/markitdown)
@@ -436,6 +440,8 @@ https://arxiv.org/abs/2506.18096
 - [Llamaindex-evaluation](https://docs.llamaindex.ai/en/stable/optimizing/evaluation/evaluation.html)
 - [tonic_validate](https://github.com/TonicAI/tonic_validate)  ![GitHub Repo stars](https://img.shields.io/github/stars/TonicAI/tonic_validate)
   - 一个用于 RAG 开发和实验跟踪的平台,用于评估检索增强生成 (RAG) 应用程序响应质量的指标。
+- [Future AGI](https://github.com/future-agi/future-agi)  ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/future-agi)
+  - 开源、可自托管的 RAG 与 Agent 评估和追踪平台（Apache-2.0）。支持自定义 LLM-as-Judge 评估，并内置不调用 LLM 的检索指标，如 Recall@K、Precision@K、NDCG@K、MRR 和 Hit Rate。
 ### Embedding
 
 - [BCEmbedding](https://github.com/netease-youdao/BCEmbedding/tree/master)
@@ -474,8 +480,15 @@ https://arxiv.org/abs/2506.18096
     </details>
 - [jina-reader](https://github.com/jina-ai/reader)
   - 它将任何 URL 转换为LLM 友好的输入，
-- [YouTube Transcript MCP](https://github.com/tubeagentkit/youtube-mcp)
-  - 获取 YouTube 视频带时间戳的字幕文字稿（支持视频自带的所有字幕语言），并可搜索 YouTube、列出频道与播放列表视频，用于把视频内容导入 RAG 流程和 Agent。提供远程 MCP 服务器和 REST API（Python/JS SDK）；客户端代码 MIT 开源，需要 GetYouTubeTranscript API Key（注册送 100 积分，之后付费）。
+- [Spider](https://github.com/spider-rs/spider)
+    <details>
+      <summary>详情</summary>
+
+    - Spider 是用 Rust 编写的开源（MIT）网络爬虫与抓取工具，面向 AI 应用和数据流水线。
+    - 抓取单个页面或爬取整站，输出 Markdown、纯文本或 HTML。
+    - 支持无头 Chrome 渲染动态页面、代理和并发控制。
+    - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
+    </details>
 
 
 ### 安全护栏
@@ -605,6 +618,8 @@ https://arxiv.org/abs/2506.18096
   - RAGLAB是一个模块化、面向研究的开源框架,用于检索增强型生成(Retrieval-Augmented Generation, RAG)算法。它提供了6种现有RAG算法的复制,以及一个全面的评估系统,包括10个基准数据集,使得RAG算法之间的公平比较和新算法、数据集和评估指标的高效开发成为可能。
 - [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)
   - WFGY 是一个面向 RAG 系统的结构化故障排查项目,提供 16 问题清单,用于系统性分析检索增强生成 (RAG) 应用中的常见失败模式,如命中错误、引用陈旧内容、分块不合理、重排序失效、多轮记忆漂移等问题,帮助开发者快速定位问题属于检索、分块、重排、提示、缓存或评估链路。
+- [Hindsight](https://github.com/vectorize-io/hindsight) ![GitHub Repo stars](https://img.shields.io/github/stars/vectorize-io/hindsight)
+  - Vectorize开源的AI智能体长期记忆系统，支持语义检索、BM25、图检索和时序检索等多种召回策略。提供记忆存储（retain）、召回（recall）和反思（reflect）三大核心操作，可自动从对话中提取事实、实体和关系构建知识图谱。支持完全本地化部署，集成LangChain、LlamaIndex、CrewAI、MCP等主流框架。
 - [bRAG-langchain](https://github.com/bRAGAI/bRAG-langchain/)
   - 这个项目是一个全面探索检索增强型生成(Retrieval-Augmented Generation, RAG)的仓库,包含从入门到高级实现的详细教程,涵盖多查询、自定义RAG构建等内容。
   - ![](https://cdn.jsdelivr.net/gh/lizhe2004/pic-repo@master//imgs/20251013092105667.png)
@@ -687,6 +702,8 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
   - 应用编辑平台，旨在开发下一代人工智能聊天机器人。无论您是否有编程经验，该平台都可以让您快速创建各种类型的聊天机器人并将其部署在不同的社交平台和消息应用程序上。
 - [Devv-ai](https://devv.ai/zh)
   - 最懂程序员的新一代 AI 搜索引擎，底层采用了RAG的大模型应用模式，LLM模型为其微调的模型。
+- [书童 Pagekin](https://github.com/EthanYoQ/Pagekin)
+  - 开源长篇小说写作桌面应用。续写和修订可以检索同一工程内的剧情与人物资料。[嵌入空间设计记录](https://github.com/EthanYoQ/Pagekin/blob/v1.5.3/docs/adr/0004-versioned-project-embedding-space.md)说明更换模型时如何保留全文检索，再验证并切换向量索引。
 
 
 
