@@ -629,6 +629,8 @@ https://arxiv.org/abs/2506.18096
   • 检索——使用 Re-Rank、RankGPT、RAG-Fusion、CRAG 对检索到的数据进行排名和优化，甚至从外部来源提取实时更新。
   • 索引——利用多表示嵌入、分层摘要和结构化搜索优化。（RAPTOR、CoLBERT、微调）
   • 生成——使用 Self-RAG 和 RRR 生成和完善响应，在需要时实现迭代推理和检索循环。
+- [free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) ![GitHub Repo stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub)
+  - 免费大模型 API 额度与试用额度的开源数据集（MIT 许可），同时收录 RAG 常用的 embedding、rerank 和 OCR 接口；每个服务商条目都标注核对日期并链接官方文档，并提供 JSON API 和 MCP 服务器，便于零成本搭建 RAG 原型时选择生成模型和向量模型。
 ### AI搜索类项目
 
 1.  https://github.com/khoj-ai/khoj ![GitHub Repo stars](https://img.shields.io/github/stars/khoj-ai/khoj)
