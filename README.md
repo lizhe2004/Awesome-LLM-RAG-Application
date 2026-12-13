@@ -417,6 +417,8 @@ https://arxiv.org/abs/2506.18096
   - Pix2Struct 是一种预训练的图像到文本模型，专为纯视觉语言理解而设计。
 - [Indexify](https://github.com/tensorlakeai/indexify) ![GitHub Repo stars](https://img.shields.io/github/stars/tensorlakeai/indexify)
   - Indexify 是一个开源引擎，用于使用可重复使用的提取器进行嵌入、转换和特征提取，为非结构化数据（视频、音频、图像和文档）快速构建数据流水线。当；流水线生成嵌入或结构化数据时，Indexify 会自动更新向量数据库、结构化数据库 (Postgres)。
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) ![GitHub Repo stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc)
+  - ReadAnyDoc 是一个开源（Apache 2.0）的 Python 文档解析库，可将 PDF、扫描件和 Office 文件转换为 Markdown、表格和按 schema 抽取的 JSON，每个抽取值都带有页码和文字位置引用。提供 CLI、HTTP API、MCP server 以及 LangChain loader。
 - [MegaParse](https://github.com/QuivrHQ/MegaParse) ![GitHub Repo stars](https://img.shields.io/github/stars/QuivrHQ/MegaParse)
   - MegaParse 是一个强大且通用的解析器,可以轻松处理各种类型的文档,包括文本、PDF、PowerPoint 演示文稿、Word 文档等。它旨在在解析过程中尽可能减少信息丢失。
   - 解析内容包括: ✅ Tables ✅ TOC ✅ Headers ✅ Footers ✅ Images
