@@ -707,6 +707,9 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
 
 
 
+- [Advanced Production Hybrid RAG Engine](https://github.com/ShashankS1011/advanced-hybrid-rag) ![GitHub Repo stars](https://img.shields.io/github/stars/ShashankS1011/advanced-hybrid-rag)
+  - MIT-licensed open-source hybrid RAG application featuring PyMuPDF table-aware multi-format ingestion, BM25 + SHA-256 isolated ChromaDB retrieval with query-adaptive weighting, FlashRank cross-encoder reranking, prompt injection guardrails, Streamlit UI ([Live Demo](https://shashanks1011-advanced-hybrid-rag-app-sofcpx.streamlit.app/)), and FastAPI SSE streaming.
+
 ## 企业级实践
 - [2025-05 Uber:Enhanced Agentic-RAG: What If Chatbots Could Deliver Near-Human Precision?](https://www.uber.com/en-PK/blog/enhanced-agentic-rag/)
 - [Qcon 句子互动 高原 Agentic RAG 的现在与未来](https://www.alipan.com/s/GLQJ9mndKfB)
