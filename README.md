@@ -704,6 +704,8 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
   - 最懂程序员的新一代 AI 搜索引擎，底层采用了RAG的大模型应用模式，LLM模型为其微调的模型。
 - [书童 Pagekin](https://github.com/EthanYoQ/Pagekin)
   - 开源长篇小说写作桌面应用。续写和修订可以检索同一工程内的剧情与人物资料。[嵌入空间设计记录](https://github.com/EthanYoQ/Pagekin/blob/v1.5.3/docs/adr/0004-versioned-project-embedding-space.md)说明更换模型时如何保留全文检索，再验证并切换向量索引。
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+  - 开源多语言循证健康知识库与零鉴权远程 MCP 服务（`https://healthvietnam.com/mcp`，CC BY 4.0）。覆盖 8 种实时语言站（`vi`/`en`/`zh`/`th`/`id`/`lo`/`km`/`my`）与 7 语种导航入口共 961 个 A–Z 医学主题，提供 `/api/search.json` 与 `/api/graph.json` 双层医疗知识图谱接口、5 个 `SKILL.md` 临床/营养技能包及 16 个浏览器端 WHO 亚太临床计算器。
 
 
 
