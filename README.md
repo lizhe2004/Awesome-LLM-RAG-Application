@@ -489,6 +489,13 @@ https://arxiv.org/abs/2506.18096
     - 支持无头 Chrome 渲染动态页面、代理和并发控制。
     - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
     </details>
+- [apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server)
+    <details>
+      <summary>详情</summary>
+
+    - 零第三方依赖的 9 合 1 网页抓取与结构化 RAG 分块 MCP 服务器及 CLI（MIT 开源，支持 `uvx` / `npx` 一键免克隆运行）。
+    - 面向 LLM 与 AI Agent 将 SEC EDGAR 美股 XBRL 财报、arXiv/PubMed 学术论文、OpenAPI/开发者文档、YouTube 时间戳字幕、Shopify 商品与 B2B 站点转化为 ~450 Token 的纯净 Markdown 分块与 SHA-256 向量 ID。
+    </details>
 
 
 ### 安全护栏
