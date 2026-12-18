@@ -704,6 +704,8 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
   - 最懂程序员的新一代 AI 搜索引擎，底层采用了RAG的大模型应用模式，LLM模型为其微调的模型。
 - [书童 Pagekin](https://github.com/EthanYoQ/Pagekin)
   - 开源长篇小说写作桌面应用。续写和修订可以检索同一工程内的剧情与人物资料。[嵌入空间设计记录](https://github.com/EthanYoQ/Pagekin/blob/v1.5.3/docs/adr/0004-versioned-project-embedding-space.md)说明更换模型时如何保留全文检索，再验证并切换向量索引。
+- [EdgarProof](https://github.com/l0K1ngg/edgarproof)
+  - 面向 SEC 10-K 年报的可审计 Agentic RAG（LangGraph + LlamaIndex）：回答拆成原子结论并逐条校验，引用定位到财报原文精确字符区间，数值题直接读取 XBRL 财务数据，无依据时拒答；附带 126 题黄金评测集与检索/财务工具消融实验，支持 CLI、FastAPI + SSE 与 MCP Server。
 
 
 
