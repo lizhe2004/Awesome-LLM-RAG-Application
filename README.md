@@ -489,7 +489,14 @@ https://arxiv.org/abs/2506.18096
     - 支持无头 Chrome 渲染动态页面、代理和并发控制。
     - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
     </details>
+- [CrawlBench](https://github.com/eejhongxin/crawlbench)
+    <details>
+      <summary>详情</summary>
 
+    - CrawlBench 是一个开源（MIT）的 Web-to-Markdown 抓取 API 基准评测与隐性成本计算器（在线榜单：[crawlbench.dev](https://crawlbench.dev)）。
+    - 在同一组 20 个公开 URL（静态文档、复杂表格、代码教程、JS 渲染页面与多语言长文）上实测对比 Firecrawl、Scrapfly、Crawl4AI、ScrapingBee、Apify、Jina Reader、Tavily Extract 等工具的通过率、P50/P95 延迟、正文纯净度、表格/代码块结构保真度与 Token 压缩率。
+    - 内置成本模型与计算器，量化静态、JS 渲染与反爬 Stealth 场景下的 5x–75x 积分倍率差异。
+    </details>
 
 ### 安全护栏
 
