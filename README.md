@@ -491,6 +491,10 @@ https://arxiv.org/abs/2506.18096
     </details>
 
 
+- [MDBench (AI Web-to-Markdown & Token Tax Benchmark)](https://github.com/rz-apiflow-studio/mdbench)
+
+    开源可复现的 RAG 网页转 Markdown 基准评测（504 次实测，横向对比 Firecrawl、Jina Reader、ScrapingBee、Tavily、Apify、ZenRows 及开源 Readability 在 `o200k_base` 垃圾 Token 税、GFM 表格/代码块完整率与总 LLM 管线成本上的差异，在线看板：https://mdbench.continuumspec.com）。
+
 ### 安全护栏
 
 - [JoySafety ](https://github.com/jd-opensource/JoySafety) ![GitHub Repo stars](https://img.shields.io/github/stars/jd-opensource/JoySafety)
