@@ -371,6 +371,9 @@ https://arxiv.org/abs/2506.18096
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
   - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
 
+- [MarkIndex](https://github.com/jackjin1997/markindex) ![GitHub Repo stars](https://img.shields.io/github/stars/jackjin1997/markindex)
+  - 面向长篇 Markdown 文档库的无向量检索工具（TypeScript，提供 CLI、MCP 服务器和 AI SDK 工具）：按文档自身的章节结构解析成树，把树、原文行和中英混排 BM25 索引存进一个 SQLite 文件，建索引不调用模型、不做 embedding；智能体通过 5 个只读工具沿「库 → 文件夹 → 文档 → 章节」逐层导航并带行号读取原文，每条证据都能按文件路径和行号范围引用。受 PageIndex 启发的独立、非官方实现。
+
 ### 预处理
 
 - [markitdown](https://github.com/microsoft/markitdown) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/markitdown)
