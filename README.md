@@ -368,6 +368,8 @@ https://arxiv.org/abs/2506.18096
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) ![GitHub Repo stars](https://img.shields.io/github/stars/MervinPraison/PraisonAI)
   - 生产就绪的多AI代理框架，支持RAG、Agentic RAG工作流、100+LLM支持、MCP协议集成、内置记忆系统（短期、长期、实体、情景记忆）和自我反思功能。
 
+- [ApeRAG](https://github.com/apecloud/ApeRAG) ![GitHub Repo stars](https://img.shields.io/github/stars/apecloud/ApeRAG)
+  - 开源（Apache-2.0）生产级 GraphRAG 与混合检索知识库平台（企业级产品 [ApeMind](https://apemind.ai/) 的开源内核），融合向量、全文、实体归一化知识图谱、摘要与视觉多模态索引，集成 MinerU 文档解析、内置 MCP 服务（`/mcp/`）以及 Docker Compose / Kubernetes Helm 部署。
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
   - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
 
