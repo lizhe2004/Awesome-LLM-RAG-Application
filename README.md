@@ -420,6 +420,8 @@ https://arxiv.org/abs/2506.18096
 - [MegaParse](https://github.com/QuivrHQ/MegaParse) ![GitHub Repo stars](https://img.shields.io/github/stars/QuivrHQ/MegaParse)
   - MegaParse 是一个强大且通用的解析器,可以轻松处理各种类型的文档,包括文本、PDF、PowerPoint 演示文稿、Word 文档等。它旨在在解析过程中尽可能减少信息丢失。
   - 解析内容包括: ✅ Tables ✅ TOC ✅ Headers ✅ Footers ✅ Images
+- [CocoIndex](https://github.com/cocoindex-io/cocoindex) ![GitHub Repo stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex)
+  - 面向 AI 的增量数据转换框架：用 Python 声明从数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到目标（Postgres/pgvector、Qdrant、LanceDB、Neo4j 等向量索引、数据库和知识图谱）的转换，提供文本切分、代码切块和 Embedding，Rust 引擎持续保持同步，只重新处理变化的部分。
 
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
