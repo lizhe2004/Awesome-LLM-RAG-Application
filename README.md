@@ -7,6 +7,7 @@ Awesome LLM RAG Application is a curated list of application resources based on 
 (latest update: 2025-12-19)
 
 --- 
+提示：更多关于agent智能体相关材料，可以访问[https://github.com/lizhe2004/awesome-llm-agent](https://github.com/lizhe2004/awesome-llm-agent)
 
 - [综述](#综述)
   - [论文](#论文)
@@ -272,7 +273,7 @@ https://arxiv.org/abs/2506.18096
 
 - [Microsoft-Retrieval Augmented Generation (RAG) in Azure AI Search](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
   - [**微软**-Azure AI 搜索之检索增强生成（RAG）](https://tczjw7bsp1.feishu.cn/docx/JJ7ldrO4Zokjq7xZIJcc5IZjnFh?from=from_copylink)
-- [**azure** openai design patterns- RAG](https://github.com/microsoft/azure-openai-design-patterns/tree/main/patterns/03-retrieval-augmented-generation)
+- [**azure** openai design patterns- RAG](https://web.archive.org/web/20231203083449/https://github.com/microsoft/azure-openai-design-patterns)
 - [IBM-What is retrieval-augmented generation-IBM](https://research.ibm.com/blog/retrieval-augmented-generation-RAG)
   - [**IBM**-什么是检索增强生成](https://tczjw7bsp1.feishu.cn/wiki/OMUVwsxlSiqjj4k4YkicUQbcnDg?from=from_copylink)
 - [**Amazon**-Retrieval Augmented Generation (RAG)](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models-customize-rag.html)
@@ -292,7 +293,7 @@ https://arxiv.org/abs/2506.18096
 
 - [Retrieval-Augmented Generation (RAG) or Fine-tuning  — Which Is the Best Tool to Boost Your LLM Application?](https://www.linkedin.com/pulse/retrieval-augmented-generation-rag-fine-tuning-which-best-victoria-s-)
   - [RAG还是微调，优化LLM应用的最佳工具是哪个？](https://tczjw7bsp1.feishu.cn/wiki/TEtHwkclWirBwqkWeddcY8HXnZf?chunked=false)
-- [提示工程、RAGs 与微调的对比](https://github.com/lizhe2004/Awesome-LLM-RAG-Application/blob/main/Prompting-RAGs-Fine-tuning.md)
+- [提示工程、RAGs 与微调的对比](https://github.com/lizhe2004/Awesome-LLM-RAG-Application/blob/main/resource/Prompting-RAGs-Fine-tuning.md)
 - [RAG vs Finetuning — Which Is the Best Tool to Boost Your LLM Application?](https://readmedium.com/https://towardsdatascience.com/rag-vs-finetuning-which-is-the-best-tool-to-boost-your-llm-application-94654b1eaba7)
   - [RAG 与微调 — 哪个是提升优化 LLM 应用的最佳工具？](https://tczjw7bsp1.feishu.cn/wiki/Cs9ywwzJSiFrg9kX2r1ch4Nxnth)
 - [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234)
@@ -367,6 +368,11 @@ https://arxiv.org/abs/2506.18096
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) ![GitHub Repo stars](https://img.shields.io/github/stars/MervinPraison/PraisonAI)
   - 生产就绪的多AI代理框架，支持RAG、Agentic RAG工作流、100+LLM支持、MCP协议集成、内置记忆系统（短期、长期、实体、情景记忆）和自我反思功能。
 
+- [ApeRAG](https://github.com/apecloud/ApeRAG) ![GitHub Repo stars](https://img.shields.io/github/stars/apecloud/ApeRAG)
+  - 开源（Apache-2.0）生产级 GraphRAG 与混合检索知识库平台（企业级产品 [ApeMind](https://apemind.ai/) 的开源内核），融合向量、全文、实体归一化知识图谱、摘要与视觉多模态索引，集成 MinerU 文档解析、内置 MCP 服务（`/mcp/`）以及 Docker Compose / Kubernetes Helm 部署。
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
+  - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
+
 ### 预处理
 
 - [markitdown](https://github.com/microsoft/markitdown) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/markitdown)
@@ -411,11 +417,13 @@ https://arxiv.org/abs/2506.18096
   - Neural Optical Understanding for Academic Documents.这是学术文档 PDF 解析器，它能理解 LaTeX 数学和表格。但对中文支持不好,需要单独微调。
 - [Pix2Struct](https://github.com/google-research/pix2struct) ![GitHub Repo stars](https://img.shields.io/github/stars/google-research/pix2struct)
   - Pix2Struct 是一种预训练的图像到文本模型，专为纯视觉语言理解而设计。
-- [Indexify](https://github.com/tensorlakeai/indexify) ![GitHub Repo stars](https://img.shields.io/github/stars/tensorlakeai/indexify)
+- [Indexify](https://web.archive.org/web/20260303185015/https://github.com/tensorlakeai/indexify) ![GitHub Repo stars](https://img.shields.io/github/stars/tensorlakeai/indexify)
   - Indexify 是一个开源引擎，用于使用可重复使用的提取器进行嵌入、转换和特征提取，为非结构化数据（视频、音频、图像和文档）快速构建数据流水线。当；流水线生成嵌入或结构化数据时，Indexify 会自动更新向量数据库、结构化数据库 (Postgres)。
 - [MegaParse](https://github.com/QuivrHQ/MegaParse) ![GitHub Repo stars](https://img.shields.io/github/stars/QuivrHQ/MegaParse)
   - MegaParse 是一个强大且通用的解析器,可以轻松处理各种类型的文档,包括文本、PDF、PowerPoint 演示文稿、Word 文档等。它旨在在解析过程中尽可能减少信息丢失。
   - 解析内容包括: ✅ Tables ✅ TOC ✅ Headers ✅ Footers ✅ Images
+- [CocoIndex](https://github.com/cocoindex-io/cocoindex) ![GitHub Repo stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex)
+  - 面向 AI 的增量数据转换框架：用 Python 声明从数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到目标（Postgres/pgvector、Qdrant、LanceDB、Neo4j 等向量索引、数据库和知识图谱）的转换，提供文本切分、代码切块和 Embedding，Rust 引擎持续保持同步，只重新处理变化的部分。
 
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
@@ -436,13 +444,15 @@ https://arxiv.org/abs/2506.18096
 - [Llamaindex-evaluation](https://docs.llamaindex.ai/en/stable/optimizing/evaluation/evaluation.html)
 - [tonic_validate](https://github.com/TonicAI/tonic_validate)  ![GitHub Repo stars](https://img.shields.io/github/stars/TonicAI/tonic_validate)
   - 一个用于 RAG 开发和实验跟踪的平台,用于评估检索增强生成 (RAG) 应用程序响应质量的指标。
+- [Future AGI](https://github.com/future-agi/future-agi)  ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/future-agi)
+  - 开源、可自托管的 RAG 与 Agent 评估和追踪平台（Apache-2.0）。支持自定义 LLM-as-Judge 评估，并内置不调用 LLM 的检索指标，如 Recall@K、Precision@K、NDCG@K、MRR 和 Hit Rate。
 ### Embedding
 
 - [BCEmbedding](https://github.com/netease-youdao/BCEmbedding/tree/master)
   - **网易有道**开发的双语和跨语种语义表征算法模型库，其中包含 **Embedding**Model和 **Reranker**Model两类基础模型。EmbeddingModel专门用于生成语义向量，在语义搜索和问答中起着关键作用，而 RerankerModel擅长优化语义搜索结果和语义相关顺序精排。
-- [BGE-Embedding](https://github.com/FlagOpen/FlagEmbedding/tree/master/FlagEmbedding/baai_general_embedding)
+- [BGE-Embedding](https://github.com/FlagOpen/FlagEmbedding/tree/master/FlagEmbedding/inference/embedder)
   - 北京智源人工智能研究院开源的embeeding通用向量模型,使用retromae 对模型进行预训练，再用对比学习在大规模成对数据上训练模型。
-- [bge-reranker-large](https://github.com/FlagOpen/FlagEmbedding/tree/master/FlagEmbedding/reranker)
+- [bge-reranker-large](https://huggingface.co/BAAI/bge-reranker-large)
   - 北京智源人工智能研究院开源，交叉编码器将对查询和答案实时计算相关性分数，这比向量模型(即双编码器)更准确，但比向量模型更耗时。 因此，它可以用来对嵌入模型返回的前k个文档重新排序
 - [gte-base-zh](https://modelscope.cn/models/iic/nlp_gte_sentence-embedding_chinese-base/summary)
   - GTE text embedding GTE中文通用文本表示模型 通义实验室提供
@@ -474,6 +484,15 @@ https://arxiv.org/abs/2506.18096
     </details>
 - [jina-reader](https://github.com/jina-ai/reader)
   - 它将任何 URL 转换为LLM 友好的输入，
+- [Spider](https://github.com/spider-rs/spider)
+    <details>
+      <summary>详情</summary>
+
+    - Spider 是用 Rust 编写的开源（MIT）网络爬虫与抓取工具，面向 AI 应用和数据流水线。
+    - 抓取单个页面或爬取整站，输出 Markdown、纯文本或 HTML。
+    - 支持无头 Chrome 渲染动态页面、代理和并发控制。
+    - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
+    </details>
 
 
 ### 安全护栏
@@ -580,7 +599,7 @@ https://arxiv.org/abs/2506.18096
 
 ### LLM部署和serving
 
-- [vllm]([vllm](https://github.com/vllm-project/vllm))
+- [vllm](https://github.com/vllm-project/vllm)
 - [OpenLLM](https://github.com/bentoml/OpenLLM)
 
 ### 可观测性
@@ -590,19 +609,23 @@ https://arxiv.org/abs/2506.18096
 - [phoenix](https://github.com/Arize-ai/phoenix) ![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix)
 - [openllmetry](https://github.com/traceloop/openllmetry) ![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry)
 - [lunary](https://lunary.ai/)
+- [traceroot](https://github.com/traceroot-ai/traceroot) ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot)
+  - 开源的 AI Agent 可观测与评测平台：追踪每一次模型调用和工具调用，用检测器标记生产环境中出问题的运行，并基于数据集运行评测。可用 Docker 自托管，也提供云服务 [traceroot.ai](https://traceroot.ai)。
 
 ### 其他
 
 - [RAGxplorer](https://github.com/gabrielchua/RAGxplorer)
   - RAGxplorer 是一种交互式 Streamlit 工具，通过将文档块和的查询问句展示为embedding向量空间中可的视化内容来支持检索增强生成 (RAG) 应用程序的构建。
-- [Rule-Based-Retrieval](https://github.com/whyhow-ai/rule-based-retrieval)
+- [Rule-Based-Retrieval](https://web.archive.org/web/20260512101251/https://github.com/whyhow-ai/rule-based-retrieval)
   - rule-based-retrieval是一个 Python 包，使您能够创建和管理具有高级筛选功能的检索增强生成 (RAG) 应用程序。它与用于文本生成的 OpenAI 和用于高效矢量数据库管理的 Pinecone 无缝集成。
 - [instructor](https://github.com/jxnl/instructor)
   - 借助大模型从一段文本中提取为结构化数据的库
 - [RAGLAB](https://github.com/fate-ubw/raglab)
   - RAGLAB是一个模块化、面向研究的开源框架,用于检索增强型生成(Retrieval-Augmented Generation, RAG)算法。它提供了6种现有RAG算法的复制,以及一个全面的评估系统,包括10个基准数据集,使得RAG算法之间的公平比较和新算法、数据集和评估指标的高效开发成为可能。
-- [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)
+- [WFGY 16 Problem Map](https://web.archive.org/web/20261124175505/https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)
   - WFGY 是一个面向 RAG 系统的结构化故障排查项目,提供 16 问题清单,用于系统性分析检索增强生成 (RAG) 应用中的常见失败模式,如命中错误、引用陈旧内容、分块不合理、重排序失效、多轮记忆漂移等问题,帮助开发者快速定位问题属于检索、分块、重排、提示、缓存或评估链路。
+- [Hindsight](https://github.com/vectorize-io/hindsight) ![GitHub Repo stars](https://img.shields.io/github/stars/vectorize-io/hindsight)
+  - Vectorize开源的AI智能体长期记忆系统，支持语义检索、BM25、图检索和时序检索等多种召回策略。提供记忆存储（retain）、召回（recall）和反思（reflect）三大核心操作，可自动从对话中提取事实、实体和关系构建知识图谱。支持完全本地化部署，集成LangChain、LlamaIndex、CrewAI、MCP等主流框架。
 - [bRAG-langchain](https://github.com/bRAGAI/bRAG-langchain/)
   - 这个项目是一个全面探索检索增强型生成(Retrieval-Augmented Generation, RAG)的仓库,包含从入门到高级实现的详细教程,涵盖多查询、自定义RAG构建等内容。
   - ![](https://cdn.jsdelivr.net/gh/lizhe2004/pic-repo@master//imgs/20251013092105667.png)
@@ -687,7 +710,11 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
   - 最懂程序员的新一代 AI 搜索引擎，底层采用了RAG的大模型应用模式，LLM模型为其微调的模型。
 - [vsummary](https://github.com/alpha03123/vsummary)
   - 开源的视频总结与本地知识库工具。导入 B站、YouTube、抖音链接或本地视频，本地转写后生成章节纪要、思维导图和知识卡片，并在多个视频的转写稿上做 RAG 问答，回答中的引用可以跳回视频原位置。
+- [书童 Pagekin](https://github.com/EthanYoQ/Pagekin)
+  - 开源长篇小说写作桌面应用。续写和修订可以检索同一工程内的剧情与人物资料。[嵌入空间设计记录](https://github.com/EthanYoQ/Pagekin/blob/v1.5.3/docs/adr/0004-versioned-project-embedding-space.md)说明更换模型时如何保留全文检索，再验证并切换向量索引。
 
+- [LazyMind](https://github.com/LazyAGI/LazyMind)
+  - 开源 AI Skill Runtime，将文档知识库、混合检索和带引用的问答连接到写作与演示工作流。
 
 
 ## 企业级实践
@@ -852,7 +879,7 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
   - [从好到优秀：如何预处理文件来加速人工智能的输出](https://tczjw7bsp1.feishu.cn/docx/HpFOdBVlIo2nE5xHN8GcPqaSnxg?from=from_copylink)
 - [Advanced RAG 02: Unveiling PDF Parsing](https://readmedium.com/https://Fpub.towardsai.net/advanced-rag-02-unveiling-pdf-parsing-b84ae866344e)
 - [Advanced RAG 07: Exploring RAG for Tables](https://readmedium.com/https://ai.plainenglish.io/advanced-rag-07-exploring-rag-for-tables-5c3fc0de7af6)
-- [5 Levels Of Text Splitting](https://github.com/FullStackRetrieval-com/RetrievalTutorials/blob/main/5_Levels_Of_Text_Splitting.ipynb)
+- [5 Levels Of Text Splitting](https://github.com/FullStackRetrieval-com/RetrievalTutorials/blob/main/tutorials/LevelsOfTextSplitting/5_Levels_Of_Text_Splitting.ipynb)
   - [Semantic Chunker](https://github.com/run-llama/llama-hub/blob/main/llama_hub/llama_packs/node_parser/semantic_chunking/semantic_chunking.ipynb)
   - [Advanced RAG 05: Exploring Semantic Chunking](https://readmedium.com/https://Fpub.towardsai.net/advanced-rag-05-exploring-semantic-chunking-97c12af20a4d)
 - [Advanced RAG series: Indexing](https://div.beehiiv.com/p/advanced-rag-series-indexing)
