@@ -605,6 +605,8 @@ https://arxiv.org/abs/2506.18096
 - [phoenix](https://github.com/Arize-ai/phoenix) ![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix)
 - [openllmetry](https://github.com/traceloop/openllmetry) ![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry)
 - [lunary](https://lunary.ai/)
+- [traceroot](https://github.com/traceroot-ai/traceroot) ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot)
+  - 开源的 AI Agent 可观测与评测平台：追踪每一次模型调用和工具调用，用检测器标记生产环境中出问题的运行，并基于数据集运行评测。可用 Docker 自托管，也提供云服务 [traceroot.ai](https://traceroot.ai)。
 
 ### 其他
 
