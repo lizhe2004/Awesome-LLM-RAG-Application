@@ -709,6 +709,8 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
 - [书童 Pagekin](https://github.com/EthanYoQ/Pagekin)
   - 开源长篇小说写作桌面应用。续写和修订可以检索同一工程内的剧情与人物资料。[嵌入空间设计记录](https://github.com/EthanYoQ/Pagekin/blob/v1.5.3/docs/adr/0004-versioned-project-embedding-space.md)说明更换模型时如何保留全文检索，再验证并切换向量索引。
 
+- [LazyMind](https://github.com/LazyAGI/LazyMind)
+  - 开源 AI Skill Runtime，将文档知识库、混合检索和带引用的问答连接到写作与演示工作流。
 
 
 ## 企业级实践
