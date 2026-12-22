@@ -426,6 +426,8 @@ https://arxiv.org/abs/2506.18096
   - 解析内容包括: ✅ Tables ✅ TOC ✅ Headers ✅ Footers ✅ Images
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) ![GitHub Repo stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex)
   - 面向 AI 的增量数据转换框架：用 Python 声明从数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到目标（Postgres/pgvector、Qdrant、LanceDB、Neo4j 等向量索引、数据库和知识图谱）的转换，提供文本切分、代码切块和 Embedding，Rust 引擎持续保持同步，只重新处理变化的部分。
+- [sovereign-ooxml-text-extract](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) ![GitHub Repo stars](https://img.shields.io/github/stars/ShatteredSovereign/sovereign-ooxml-text-extract)
+  - Node.js library and CLI with no runtime dependencies that extracts plain text from `.docx`, `.xlsx` and `.pptx` files for indexing or feeding to a language model. It reads only the XML parts that hold text and enforces limits on entry count and uncompressed size, counted while inflating, so a hostile archive cannot expand past a set budget.
 
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
