@@ -374,6 +374,8 @@ https://arxiv.org/abs/2506.18096
   - 开源（Apache-2.0）生产级 GraphRAG 与混合检索知识库平台（企业级产品 [ApeMind](https://apemind.ai/) 的开源内核），融合向量、全文、实体归一化知识图谱、摘要与视觉多模态索引，集成 MinerU 文档解析、内置 MCP 服务（`/mcp/`）以及 Docker Compose / Kubernetes Helm 部署。
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom)
   - ClickHouse 开源的自托管 MCP 服务器和 HTTP API：为 AI 智能体提供带引用的文档检索（支持 PDF、DOCX、PPTX，按文档结构切分）、跨会话共享的长期记忆和代码仓库索引，一次检索同时覆盖记忆、文档和历史会话，数据存储在 ClickHouse 中。
+- [Mirabase](https://github.com/mirabase/mirabase) ![GitHub Repo stars](https://img.shields.io/github/stars/mirabase/mirabase)
+  - 面向 AI 智能体的开源（Apache-2.0）上下文系统，在同一份数据上管理版本化文件、知识库与长期记忆：支持全文检索与语义检索，检索结果标明文件版本，提取的记忆标明来源版本和原句，并为每个任务编译一份带引用、符合 token 预算的上下文包；提供 MCP、REST API 与 SDK，可自托管。
 
 ### 预处理
 
