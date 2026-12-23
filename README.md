@@ -471,18 +471,17 @@ https://arxiv.org/abs/2506.18096
     - 采用高级算法进行高效抽取,减少对昂贵模型的依赖。
     - 完全开源无API密钥,支持Docker和云端集成。
     </details>
-- [firecrawl](https://github.com/mendableai/firecrawl)
+- [Firecrawl](https://github.com/firecrawl/firecrawl)
     <details>
       <summary>详情</summary>
 
-    Firecrawl 是一个强大的 API 服务,可以从任何网站抓取数据并转换为干净的 Markdown 或结构化数据。它具有高级的抓取、爬取和数据提取功能,可以帮助您的 AI 应用程序获取干净的数据。
+    Firecrawl 是一个开源的网页搜索与数据获取引擎，可通过统一 API、MCP 和 CLI 将网页与文档转换为干净的 Markdown 或结构化数据，并支持通过 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/research) 接入科研与多领域数据提供方（data providers）。
 
     主要功能点
-    - 抓取: 抓取网页内容并以 LLM 就绪格式(Markdown、结构化数据、截图、HTML)返回
-    - 爬取: 抓取网页上的所有 URL 并以 LLM 就绪格式返回内容
-    - 映射: 输入一个网站,获取该网站的所有 URL - 速度极快
-    强大的功能: 支持 LLM 就绪格式、代理、反机器人机制、动态内容(JS 渲染)、输出解析、编排等
-    - 可定制性: 排除标签、在身份验证墙后爬取、最大爬取深度等
+    - Search 与 Scrape: 搜索全网并抓取网页内容，返回干净的 Markdown、结构化 JSON、截图或 HTML
+    - Parse、Crawl 与 Map: 解析 PDF/文档、整站爬取子页面并快速映射全站 URL
+    - Interact、Agent 与 Monitor: 支持页面交互（点击、表单、动态 JS 渲染）、多步网页检索与页面变更监控
+    - Firecrawl Alexandria: 在同一套 API、MCP 或 CLI 中调用科研与专业领域数据提供方，适合 RAG 与知识库构建
     </details>
 - [jina-reader](https://github.com/jina-ai/reader)
   - 它将任何 URL 转换为LLM 友好的输入，
