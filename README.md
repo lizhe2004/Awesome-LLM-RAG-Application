@@ -499,6 +499,8 @@ https://arxiv.org/abs/2506.18096
 
 ### 安全护栏
 
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp)
+  - 零外部依赖的 MIT 开源只读 MCP Server（支持 stdio 与 Streamable HTTP，已上线 Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`），面向 RAG 知识库文档入库前的本地零上传安全审计：基于 `node:zlib` 单遍 O(N) `/FlateDecode` 流扫描检测 PDF 黑框伪涂黑底层残留文本、隐藏批注与 `/Info` + XMP 元数据泄露，防止敏感信息在切块索引阶段意外进入向量库。
 - [JoySafety ](https://github.com/jd-opensource/JoySafety) ![GitHub Repo stars](https://img.shields.io/github/stars/jd-opensource/JoySafety)
   - JoySafety 是一个开源的大模型安全框架。该框架在京东内部广泛应用，覆盖AI导购、物流客服、销售助手、医疗问诊、商家工作台、法务咨询、安全问答等场景，支持日均亿级调用、95%+攻击拦截率，致力于为企业提供一套成熟、可靠、免费的大模型安全防护方案。
 - [NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)  ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails)
