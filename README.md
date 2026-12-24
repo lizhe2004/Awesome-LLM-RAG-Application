@@ -688,6 +688,7 @@ https://arxiv.org/abs/2506.18096
 - https://github.com/langchain-ai/open_deep_research  ![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/open_deep_research)
 - https://github.com/jina-ai/node-DeepResearch  ![GitHub Repo stars](https://img.shields.io/github/stars/jina-ai/node-DeepResearch)
 - https://github.com/bytedance/deer-flow  ![GitHub Repo stars](https://img.shields.io/github/stars/bytedance/deer-flow)
+- [AISearch.sh](https://aisearch.sh/) - Curated directory of AI search engines, web-search APIs for agents, RAG search, and web crawlers.
 - https://github.com/dzhng/deep-research  ![GitHub Repo stars](https://img.shields.io/github/stars/dzhng/deep-research)
 - https://github.com/langchain-ai/local-deep-researcher  ![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/local-deep-researcher)
 - https://github.com/zilliztech/deep-searcher  ![GitHub Repo stars](https://img.shields.io/github/stars/zilliztech/deep-searcher)
