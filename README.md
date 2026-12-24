@@ -405,6 +405,8 @@ https://arxiv.org/abs/2506.18096
 
     该库提供了用于摄取和预处理图像和文本文档（如 PDF、HTML、WORD 文档等）的开源组件。 unstructured的使用场景围绕着简化和优化LLM数据处理工作流程，   unstructured模块化功能和连接器形成了一个有内聚性的系统，简化了数据摄取和预处理，使其能够适应不同的平台，并有效地将非结构化数据转换为结构化输出。
     </details>
+- [rag-markdown-chunker-spec](https://github.com/DONJELESEIN/rag-markdown-chunker-spec) ![GitHub Repo stars](https://img.shields.io/github/stars/DONJELESEIN/rag-markdown-chunker-spec)
+  - 零依赖 Node.js 22+ Markdown 标题感知分块器与 RAG JSONL 规范（MIT 开源）：保留 Markdown 表格与围栏代码块完整性，为每个分块附加 `H1 > H2 > H3` 层级面包屑并支持 256/512/1024 token 预算。
 
 - [Open Parse](https://github.com/Filimoa/open-parse) ![GitHub Repo stars](https://img.shields.io/github/stars/Filimoa/open-parse)
   - 对文档进行分块是一项具有挑战性的任务，它支撑着任何 RAG 系统。高质量的结果对于人工智能应用的成功至关重要，但大多数开源库处理复杂文档的能力都受到限制。
