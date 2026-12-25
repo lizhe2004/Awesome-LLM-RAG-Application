@@ -449,7 +449,7 @@ https://arxiv.org/abs/2506.18096
 - [Future AGI](https://github.com/future-agi/future-agi)  ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/future-agi)
   - 开源、可自托管的 RAG 与 Agent 评估和追踪平台（Apache-2.0）。支持自定义 LLM-as-Judge 评估，并内置不调用 LLM 的检索指标，如 Recall@K、Precision@K、NDCG@K、MRR 和 Hit Rate。
 - [citation-integrity-benchmark-2026](https://github.com/lewis-hue/citation-integrity-benchmark-2026)  ![GitHub Repo stars](https://img.shields.io/github/stars/lewis-hue/citation-integrity-benchmark-2026)
-  - MIT 开源可复现的 2026 引文与学术写作完整性基准，通过 Crossref 与 OpenAlex 实时校验 DOI 幻觉、撤稿论文与 BibTeX 元数据偏差，适用于评估 RAG 与深度研究系统的引文忠实度。
+  - MIT 开源可复现的 2026 引文与学术写作完整性基准，通过 Crossref 与 OpenAlex 实时校验 DOI 幻觉与作者/年份元数据偏差，并结合本地词法与结构指标评估学术文本完整性，适用于评测 RAG 与深度研究系统的引文忠实度。
 ### Embedding
 
 - [BCEmbedding](https://github.com/netease-youdao/BCEmbedding/tree/master)
