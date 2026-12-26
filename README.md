@@ -495,6 +495,14 @@ https://arxiv.org/abs/2506.18096
     - 支持无头 Chrome 渲染动态页面、代理和并发控制。
     - 可通过 Rust crate、Python 和 Node 客户端或 MCP 服务器使用。
     </details>
+- [webdataeval-bench](https://github.com/liwj4518-ops/webdataeval-bench)
+    <details>
+      <summary>详情</summary>
+
+    - WebDataEval 开源（MIT）RAG 网页抓取与 Markdown 清洗评测套件，附单源 9 家抓取 API 计费引擎与[在线成本计算器](https://webdataeval.com/zh/)。
+    - 基于自有合规合成 HTML/SPA 靶场实测：干净 Markdown 清洗平均压缩 62.6% 输入 Token（JS 渲染 SPA 表格达 74.8%），解析耗时低于 3ms。
+    - 拆解 Firecrawl、Crawl4AI、ScrapingBee、Apify、Bright Data、Oxylabs、ScraperAPI、ZenRows、Decodo 的真实 1x–75x 积分倍率与内置 JSON 提取总成本。
+    </details>
 
 
 ### 安全护栏
