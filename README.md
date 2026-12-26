@@ -717,6 +717,8 @@ https://github.com/nickscamara/open-deep-research  ![GitHub Repo stars](https://
 
 - [LazyMind](https://github.com/LazyAGI/LazyMind)
   - 开源 AI Skill Runtime，将文档知识库、混合检索和带引用的问答连接到写作与演示工作流。
+- [FinHot（金融热榜）](https://finhot.wangdada8208.xyz/en/agent)
+  - 免费、匿名只读、无密钥的中英双语财经新闻与事件时间线检索层，面向 RAG 与 AI 智能体提供远程 Streamable HTTP MCP（7 个只读工具）、OpenAPI 3.1 REST API、双语 RSS 与 `llms.txt`（配套文档与 MIT 参考封装见 [finhot-mcp](https://github.com/wangdada8208/finhot-mcp)）。
 
 
 ## 企业级实践
