@@ -427,6 +427,9 @@ https://arxiv.org/abs/2506.18096
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) ![GitHub Repo stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex)
   - 面向 AI 的增量数据转换框架：用 Python 声明从数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到目标（Postgres/pgvector、Qdrant、LanceDB、Neo4j 等向量索引、数据库和知识图谱）的转换，提供文本切分、代码切块和 Embedding，Rust 引擎持续保持同步，只重新处理变化的部分。
 
+- [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) ![GitHub Repo stars](https://img.shields.io/github/stars/omnidocai/PP-DocLayoutV4)
+  - Apache-2.0 跨平台文档版面分析移植（ONNX Runtime、OpenVINO、PaddlePaddle 与 Rust），输出 25 类版面标签、四点框与阅读顺序，适用于 RAG 的 PDF 预处理与版面切分；配套公开评测 [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench)。
+
 ### 路由
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
 
