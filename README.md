@@ -428,6 +428,7 @@ https://arxiv.org/abs/2506.18096
   - 面向 AI 的增量数据转换框架：用 Python 声明从数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到目标（Postgres/pgvector、Qdrant、LanceDB、Neo4j 等向量索引、数据库和知识图谱）的转换，提供文本切分、代码切块和 Embedding，Rust 引擎持续保持同步，只重新处理变化的部分。
 
 ### 路由
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 - [semantic-router](https://github.com/aurelio-labs/semantic-router)
 
 ### 评测框架
