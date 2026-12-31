@@ -613,6 +613,8 @@ https://arxiv.org/abs/2506.18096
 - [lunary](https://lunary.ai/)
 - [traceroot](https://github.com/traceroot-ai/traceroot) ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot)
   - 开源的 AI Agent 可观测与评测平台：追踪每一次模型调用和工具调用，用检测器标记生产环境中出问题的运行，并基于数据集运行评测。可用 Docker 自托管，也提供云服务 [traceroot.ai](https://traceroot.ai)。
+- [LogBrew](https://logbrew.co)
+  - 应用监控与可观测性平台，在一个工具中关联错误追踪、日志管理、分布式链路追踪、应用指标、发布健康与产品分析。支持 OpenTelemetry (OTLP/HTTP)、MIT 开源 SDK ([LogBrewCo/sdk](https://github.com/LogBrewCo/sdk)) 和 Apache-2.0 托管 MCP 服务器 ([LogBrewCo/mcp](https://github.com/LogBrewCo/mcp))，方便任意 AI 编程助手直接排查线上异常与慢请求。提供慷慨的免费层，每月包含 10 万条错误、50 GB 日志、50 GB 指标与 5000 万条链路 Span，30 天保留且不限团队成员，无需信用卡。
 
 ### 其他
 
